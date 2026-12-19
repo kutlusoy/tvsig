@@ -26,9 +26,12 @@
     <string name="settings_folder_helper">Mit „Ordner auswählen“ aus einer Liste wählbar</string>
     <string name="settings_subfolder">Ordner (Pfad)</string>
     <string name="settings_delay">Anzeigedauer pro Bild</string>
+    <string name="settings_carousel">Karussellzeit vor den Videos</string>
     <string name="option_previous">Vorheriger Wert</string>
     <string name="option_next">Nächster Wert</string>
     <string name="seconds_format">%d Sekunden</string>
+    <string name="minutes_format">%d Minuten</string>
+    <string name="carousel_off">Aus</string>
     <string name="settings_remote_hint">Pfeiltasten links und rechts ändern den Wert, OK schaltet weiter, Zurück bricht ab.</string>
     <string name="settings_section_source">Quelle</string>
     <string name="settings_section_playback">Wiedergabe</string>

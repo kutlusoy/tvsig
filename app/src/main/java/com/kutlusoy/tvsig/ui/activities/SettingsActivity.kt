@@ -46,6 +46,7 @@ class SettingsActivity : AppCompatActivity() {
     private var rotation = 0
 
     private val delayOptions = listOf(3, 5, 8, 10, 15, 20, 30, 45, 60, 90, 120, 180, 300)
+    private val carouselMinutes = listOf(0, 1, 2, 3, 5, 10, 15, 30, 60)
     private val orientationOptions: List<Int> by lazy {
         val all = listOf(
             OrientationHelper.ORIENTATION_AUTO,
@@ -101,6 +102,12 @@ class SettingsActivity : AppCompatActivity() {
 
             delayRow.setOptions(delayOptions.map { getString(R.string.seconds_format, it) }, nearestDelayIndex(settings.slideDelay))
             delayRow.onSelectionChanged = { viewModel.updateSettings(slideDelay = delayOptions[it]) }
+
+            carouselRow.setOptions(
+                carouselMinutes.map { if (it == 0) getString(R.string.carousel_off) else getString(R.string.minutes_format, it) },
+                nearestCarouselIndex(settings.carouselSeconds)
+            )
+            carouselRow.onSelectionChanged = { viewModel.updateSettings(carouselSeconds = carouselMinutes[it] * 60) }
 
             transitionRow.setOptions(resources.getStringArray(R.array.transition_options).toList(), settings.transition)
             transitionRow.onSelectionChanged = { viewModel.updateSettings(transition = it) }
@@ -232,6 +239,9 @@ class SettingsActivity : AppCompatActivity() {
         }
         bindingFields = false
     }
+
+    private fun nearestCarouselIndex(seconds: Int): Int =
+        carouselMinutes.indices.minByOrNull { abs(carouselMinutes[it] * 60 - seconds) } ?: 0
 
     private fun nearestDelayIndex(seconds: Int): Int =
         delayOptions.indices.minByOrNull { abs(delayOptions[it] - seconds.coerceAtLeast(Constants.MIN_SLIDE_DELAY_SECONDS)) } ?: 0

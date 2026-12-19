@@ -20,6 +20,7 @@ class PreferenceHelper private constructor(context: Context) {
         private const val KEY_DRIVE_ID = "drive_id"
         private const val KEY_DRIVE_PATH = "drive_path"
         private const val KEY_SLIDE_DELAY = "slide_delay"
+        private const val KEY_CAROUSEL_SECONDS = "carousel_seconds"
         private const val KEY_ORIENTATION = "orientation"
         private const val KEY_TRANSITION = "transition"
         private const val KEY_BACKDROP = "backdrop"
@@ -90,6 +91,13 @@ class PreferenceHelper private constructor(context: Context) {
         preferences.edit {
             putInt(KEY_SLIDE_DELAY, seconds)
         }
+    }
+
+    /** How long only images run in a loop before the videos come, 0 = every image once, then the videos. */
+    fun getCarouselSeconds(): Int = preferences.getInt(KEY_CAROUSEL_SECONDS, 0)
+
+    fun setCarouselSeconds(seconds: Int) {
+        preferences.edit { putInt(KEY_CAROUSEL_SECONDS, seconds) }
     }
 
     fun getTransition(): Int = preferences.getInt(KEY_TRANSITION, TransitionType.DEFAULT.id)

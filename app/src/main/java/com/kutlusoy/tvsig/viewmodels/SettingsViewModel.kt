@@ -35,6 +35,7 @@ class SettingsViewModel(application: Application) : AndroidViewModel(application
         driveId = preferenceHelper.getDriveId(),
         drivePath = preferenceHelper.getDrivePath(),
         slideDelay = preferenceHelper.getSlideDelay(),
+        carouselSeconds = preferenceHelper.getCarouselSeconds(),
         transition = preferenceHelper.getTransition(),
         backdrop = preferenceHelper.getBackdrop(),
         language = preferenceHelper.getLanguage(),
@@ -50,6 +51,7 @@ class SettingsViewModel(application: Application) : AndroidViewModel(application
         driveId: String? = null,
         drivePath: String? = null,
         slideDelay: Int? = null,
+        carouselSeconds: Int? = null,
         transition: Int? = null,
         backdrop: Int? = null,
         language: Int? = null,
@@ -65,6 +67,7 @@ class SettingsViewModel(application: Application) : AndroidViewModel(application
             driveId = driveId ?: current.driveId,
             drivePath = drivePath ?: current.drivePath,
             slideDelay = slideDelay ?: current.slideDelay,
+            carouselSeconds = carouselSeconds ?: current.carouselSeconds,
             transition = transition ?: current.transition,
             backdrop = backdrop ?: current.backdrop,
             language = language ?: current.language,
@@ -83,6 +86,7 @@ class SettingsViewModel(application: Application) : AndroidViewModel(application
             setDriveId(s.driveId)
             setDrivePath(s.drivePath)
             setSlideDelay(s.slideDelay)
+            setCarouselSeconds(s.carouselSeconds)
             setTransition(s.transition)
             setBackdrop(s.backdrop)
             setLanguage(s.language)

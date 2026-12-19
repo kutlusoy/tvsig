@@ -92,6 +92,7 @@ Supported files:
 ### Playback
 
 - Images are shown for the configured duration (minimum 3 seconds), videos are played to the end.
+- With a carousel time the images run in a loop (in the order of the playlist) until that time is over. The image on screen is shown to its end, then all videos play once, then the carousel starts again. The time counts from the first image of a carousel round, so a time shorter than one round of the images still shows every image once. Without a carousel time, or when the folder holds only images or only videos, the playlist is played in its order as usual.
 - The playlist loops endlessly. Files that cannot be played are skipped, and when none of them works the app shows a message and tries again after 30 seconds.
 - The next file is downloaded in advance, so there is no pause between two items.
 - Images and videos are shown completely, fitted into the screen. Where the content does not fill the screen, the empty area is filled with a very strongly blurred, evenly zoomed copy of the same picture (for videos of one frame of it). Nothing is ever stretched. A setting switches the backdrop to a mirrored continuation of the picture, which has no visible seam at the edge.
@@ -131,6 +132,7 @@ Press the back key (or the back button of a TV remote) and enter the PIN. The de
 - Source type: web server or Google Drive
 - Base URL and subfolder (web server) or ID of the main Drive folder and folder (Drive), "Choose folder", "Test connection" and "Set up with a smartphone"
 - Display time per image: 3, 5, 8, 10, 15, 20, 30, 45, 60, 90, 120, 180 or 300 seconds
+- Carousel time before the videos: off, or 1, 2, 3, 5, 10, 15, 30 or 60 minutes (the earliest time the videos come after the images started to loop, off is one round of the images, then the videos)
 - Language: automatic (the language of the device), English, German or Turkish
 - Backdrop around images: zoomed and blurred, or mirrored and blurred
 - Transition effect: none, fade, slide (left, right, up, down), zoom in, zoom out or random (a different effect for every change)
@@ -208,7 +210,7 @@ The release workflow needs these repository secrets (Settings, Secrets and varia
 
 The full step by step guide (creating the keystore, setting the secrets on Windows, Linux and macOS, running a release, troubleshooting) is in [doc/guideline-release-signing.md](doc/guideline-release-signing.md).
 
-The version of the app is in one file, **`app/version.txt`** (for example `0.0.4`, or `0.1.0-rc1` for a pre-release). The Android version name is that text, the version code is derived from it (`major * 1,000,000 + minor * 1,000 + patch`, so `0.0.4` is 2, `0.1.0` is 1000 and `1.0.0` is 1000000). `tools/version.py` checks the file and the release workflow compares it with the tag.
+The version of the app is in one file, **`app/version.txt`** (for example `0.0.4`, or `0.1.0-rc1` for a pre-release). The Android version name is that text, the version code is derived from it (`major * 1,000,000 + minor * 1,000 + patch`, so `0.0.4` is 4, `0.1.0` is 1000 and `1.0.0` is 1000000). `tools/version.py` checks the file and the release workflow compares it with the tag.
 
 To release: change `app/version.txt`, commit, then push the matching tag.
 

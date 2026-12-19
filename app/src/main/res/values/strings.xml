@@ -36,9 +36,12 @@
     <string name="settings_folder_helper">Can be chosen from a list with \"Choose folder\"</string>
     <string name="settings_subfolder">Folder (path)</string>
     <string name="settings_delay">Display time per image</string>
+    <string name="settings_carousel">Carousel time before the videos</string>
     <string name="option_previous">Previous value</string>
     <string name="option_next">Next value</string>
     <string name="seconds_format">%d seconds</string>
+    <string name="minutes_format">%d minutes</string>
+    <string name="carousel_off">Off</string>
     <string name="settings_remote_hint">Left and right arrow keys change the value, OK steps forward, Back cancels.</string>
     <string name="settings_section_source">Source</string>
     <string name="settings_section_playback">Playback</string>
