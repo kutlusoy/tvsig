@@ -128,7 +128,13 @@ class SettingsActivity : AppCompatActivity() {
             themeRow.onSelectionChanged = { viewModel.updateSettings(isDarkMode = it == 1) }
 
             languageRow.setOptions(
-                listOf(getString(R.string.language_auto), getString(R.string.language_en), getString(R.string.language_de), getString(R.string.language_tr)),
+                listOf(
+                    R.string.language_auto, R.string.language_en, R.string.language_de, R.string.language_tr,
+                    R.string.language_pt, R.string.language_es, R.string.language_fr, R.string.language_it,
+                    R.string.language_nl, R.string.language_pl, R.string.language_ru, R.string.language_hr,
+                    R.string.language_sr, R.string.language_bs, R.string.language_bg, R.string.language_el,
+                    R.string.language_ro, R.string.language_sq, R.string.language_sl
+                ).map { getString(it) },
                 settings.language
             )
             languageRow.onSelectionChanged = { viewModel.updateSettings(language = it) }

@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_title">O aplikaciji TVSig</string>
+    <string name="about_version">Verzija: %1$s (%2$d)</string>
+    <string name="about_author">Autor: %s</string>
+    <string name="about_repo">Repozitorij: %s</string>
+    <string name="about_license">Licenca: MIT</string>
+    <string name="about_contact">Kontakt: %s</string>
+    <string name="pin_enter">Unesite PIN</string>
+    <string name="pin_incorrect">Pogrešan PIN</string>
+    <string name="button_exit">Izlaz</string>
+    <string name="button_change_pin">Promijeni PIN</string>
+    <string name="pin_changed">PIN je promijenjen</string>
+    <string name="pin_current">Trenutni PIN</string>
+    <string name="pin_new">Novi PIN</string>
+    <string name="pin_confirm_new">Potvrdite novi PIN</string>
+    <string name="error_pins_dont_match">PIN-ovi se ne podudaraju</string>
+    <string name="settings_title">Postavke</string>
+    <string name="settings_base_url">Osnovni URL web poslužitelja</string>
+    <string name="settings_base_url_helper">npr. https://example.com/signage</string>
+    <string name="settings_drive_id">ID glavne mape na Driveu</string>
+    <string name="settings_drive_id_helper">ID se nalazi u poveznici mape iza /folders/</string>
+    <string name="settings_source_type">Vrsta izvora</string>
+    <string name="source_web">Web poslužitelj</string>
+    <string name="source_drive">Google Drive</string>
+    <string name="settings_folder_helper">Može se odabrati s popisa pomoću \"Odaberi mapu\"</string>
+    <string name="settings_subfolder">Mapa (putanja)</string>
+    <string name="settings_delay">Vrijeme prikaza po slici</string>
+    <string name="settings_carousel">Vrijeme vrtuljka prije videozapisa</string>
+    <string name="option_previous">Prethodna vrijednost</string>
+    <string name="option_next">Sljedeća vrijednost</string>
+    <string name="seconds_format">%d sekundi</string>
+    <string name="minutes_format">%d minuta</string>
+    <string name="carousel_off">Isključeno</string>
+    <string name="settings_remote_hint">Lijeva i desna strelica mijenjaju vrijednost, OK ide dalje, Natrag otkazuje.</string>
+    <string name="settings_section_source">Izvor</string>
+    <string name="settings_section_playback">Reprodukcija</string>
+    <string name="settings_section_display">Zaslon</string>
+    <string name="settings_section_security">Sigurnost i održavanje</string>
+    <string name="settings_pick_folder">Odaberi mapu</string>
+    <string name="folder_picker_title">Odaberite mapu</string>
+    <string name="folder_picker_loading">Učitavanje mapa…</string>
+    <string name="folder_picker_root">Glavna mapa</string>
+    <string name="folder_picker_use">✓  Koristi ovu mapu</string>
+    <string name="folder_picker_up">↑  Jednu razinu gore</string>
+    <string name="folder_picker_folder">›  %s</string>
+    <string name="folder_picker_empty">Nema više podmapa</string>
+    <string name="folder_picker_max_depth">Dosegnuta najveća dubina (%d razina)</string>
+    <string name="folder_picker_error">Mape nije moguće učitati: %s</string>
+    <string name="settings_remote_setup">Postavljanje pametnim telefonom</string>
+    <string name="remote_title">Postavljanje pametnim telefonom</string>
+    <string name="remote_hint">Povežite pametni telefon na istu Wi-Fi mrežu, skenirajte QR kod kamerom i tamo unesite postavke.</string>
+    <string name="remote_no_network">Nema mrežne veze. Povežite televizor na mrežu.</string>
+    <string name="remote_failed">Postavljanje nije moguće pokrenuti.</string>
+    <string name="settings_test_connection">Testiraj vezu</string>
+    <string name="test_running">Testiranje…</string>
+    <string name="test_ok">Pronađeno datoteka: %1$d (slika: %2$d, videozapisa: %3$d)</string>
+    <string name="test_failed">Neuspjeh: %s</string>
+    <string name="test_no_url">Najprije unesite izvor</string>
+    <string name="settings_transition">Efekt prijelaza</string>
+    <string name="settings_backdrop">Pozadina iza slika</string>
+    <string name="backdrop_zoom">Povećano i zamućeno</string>
+    <string name="backdrop_mirror">Zrcaljeno i zamućeno</string>
+    <string name="settings_orientation">Orijentacija zaslona</string>
+    <string name="settings_theme">Tema aplikacije</string>
+    <string name="settings_language">Jezik</string>
+    <string name="language_auto">Automatski</string>
+    <string name="orientation_auto">Automatski (samo mobilni uređaji)</string>
+    <string name="orientation_landscape">Vodoravno</string>
+    <string name="orientation_90">Zakrenuto za 90°</string>
+    <string name="orientation_180">Zakrenuto za 180°</string>
+    <string name="orientation_270">Zakrenuto za 270°</string>
+    <string name="theme_light">Svijetla</string>
+    <string name="theme_dark">Tamna</string>
+    <string name="cache_clear">Očisti predmemoriju</string>
+    <string name="button_cancel">Odustani</string>
+    <string name="button_save">Spremi</string>
+    <string name="button_close">Zatvori</string>
+    <string name="error_no_base_url">Izvor još nije postavljen.\n\nPritisnite tipku Natrag ili dodirnite ovdje, unesite PIN i otvorite postavke.</string>
+    <string name="error_load_failed">Medij nije moguće učitati: %s</string>
+    <string name="error_no_playable_media">Nije pronađen medij koji se može reproducirati</string>
+    <string name="error_offline">Nema mrežne veze</string>
+    <string name="error_no_media">U mapi nema slika ni videozapisa</string>
+    <string name="error_blocked">Poslužitelj je umjesto datoteke poslao web stranicu (ograničenje pristupa ili preuzimanja)</string>
+    <string name="error_drive_link">ID mape na Google Driveu nije pronađen</string>
+    <string name="error_drive_folder">Mapa na Driveu nije pronađena ili nije podijeljena sa svima koji imaju poveznicu</string>
+    <string name="error_listing">Popis mape nije dostupan na poslužitelju</string>
+    <string name="foreground_service_notification_text">Digitalna signalizacija radi u pozadini</string>
+    <string name="foreground_service_channel_name">Usluga digitalne signalizacije TVSig</string>
+    <string name="foreground_service_channel_description">Održava aplikaciju digitalne signalizacije TVSig pokrenutom</string>
+    <string-array name="transition_options">
+        <item>Bez prijelaza</item>
+        <item>Zatamnjenje</item>
+        <item>Klizanje ulijevo</item>
+        <item>Klizanje udesno</item>
+        <item>Klizanje prema gore</item>
+        <item>Klizanje prema dolje</item>
+        <item>Povećanje</item>
+        <item>Smanjenje</item>
+        <item>Nasumično</item>
+    </string-array>
+    <string name="settings_section_updates">Ažuriranja</string>
+    <string name="update_installed_version">Instalirana verzija: %s</string>
+    <string name="settings_check_update">Provjeri ažuriranja</string>
+    <string name="update_checking">Provjera …</string>
+    <string name="update_available">Ažuriranje je dostupno: %s</string>
+    <string name="update_current">Instalirana je najnovija verzija (%s)</string>
+    <string name="update_none">Nije pronađeno izdanje</string>
+    <string name="update_check_failed">Ažuriranja nije moguće provjeriti: %s</string>
+    <string name="settings_install_update">Instaliraj verziju %s</string>
+    <string name="update_downloading">Preuzimanje … %d%%</string>
+    <string name="update_verifying">Provjera preuzete datoteke …</string>
+    <string name="update_installing">Instalacija … aplikacija će se nakon toga ponovno pokrenuti</string>
+    <string name="update_needs_permission">Dopustite aplikaciji TVSig instaliranje aplikacija na sljedećem zaslonu, a zatim ponovno pritisnite Instaliraj</string>
+    <string name="update_failed">Ažuriranje nije uspjelo: %s</string>
+    <string name="update_debug_build">Ažuriranja su dostupna samo u izdanju aplikacije</string>
+    <string name="update_error_network">Nema veze s GitHubom</string>
+    <string name="update_error_no_apk">Izdanje nema APK datoteku</string>
+    <string name="update_error_no_checksum">Izdanje nema datoteku s kontrolnim zbrojem, ažuriranje se neće instalirati</string>
+    <string name="update_error_checksum">Kontrolni zbroj preuzete datoteke ne odgovara, ažuriranje se neće instalirati</string>
+    <string name="update_error_insecure">Adresa za preuzimanje nije sigurna</string>
+    <string name="update_error_too_large">Datoteka ažuriranja neočekivano je velika</string>
+    <string name="update_error_storage">Nema dovoljno slobodnog prostora za pohranu</string>
+</resources>

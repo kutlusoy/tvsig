@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_title">Rreth TVSig</string>
+    <string name="about_version">Versioni: %1$s (%2$d)</string>
+    <string name="about_author">Autori: %s</string>
+    <string name="about_repo">Depoja: %s</string>
+    <string name="about_license">Licenca: MIT</string>
+    <string name="about_contact">Kontakti: %s</string>
+    <string name="pin_enter">Shkruani PIN-in</string>
+    <string name="pin_incorrect">PIN i gabuar</string>
+    <string name="button_exit">Dil</string>
+    <string name="button_change_pin">Ndrysho PIN-in</string>
+    <string name="pin_changed">PIN-i u ndryshua</string>
+    <string name="pin_current">PIN aktual</string>
+    <string name="pin_new">PIN i ri</string>
+    <string name="pin_confirm_new">Konfirmoni PIN-in e ri</string>
+    <string name="error_pins_dont_match">PIN-et nuk përputhen</string>
+    <string name="settings_title">Cilësimet</string>
+    <string name="settings_base_url">URL-ja bazë e serverit të uebit</string>
+    <string name="settings_base_url_helper">p.sh. https://example.com/signage</string>
+    <string name="settings_drive_id">ID e dosjes kryesore në Drive</string>
+    <string name="settings_drive_id_helper">ID gjendet te lidhja e dosjes pas /folders/</string>
+    <string name="settings_source_type">Lloji i burimit</string>
+    <string name="source_web">Server uebi</string>
+    <string name="source_drive">Google Drive</string>
+    <string name="settings_folder_helper">Mund të zgjidhet nga një listë me \"Zgjidh dosjen\"</string>
+    <string name="settings_subfolder">Dosja (shtegu)</string>
+    <string name="settings_delay">Koha e shfaqjes për imazh</string>
+    <string name="settings_carousel">Koha e karuselit para videove</string>
+    <string name="option_previous">Vlera e mëparshme</string>
+    <string name="option_next">Vlera tjetër</string>
+    <string name="seconds_format">%d sekonda</string>
+    <string name="minutes_format">%d minuta</string>
+    <string name="carousel_off">Joaktiv</string>
+    <string name="settings_remote_hint">Shigjetat majtas e djathtas ndryshojnë vlerën, OK vazhdon, Prapa anulon.</string>
+    <string name="settings_section_source">Burimi</string>
+    <string name="settings_section_playback">Luajtja</string>
+    <string name="settings_section_display">Ekrani</string>
+    <string name="settings_section_security">Siguria dhe mirëmbajtja</string>
+    <string name="settings_pick_folder">Zgjidh dosjen</string>
+    <string name="folder_picker_title">Zgjidhni një dosje</string>
+    <string name="folder_picker_loading">Po ngarkohen dosjet…</string>
+    <string name="folder_picker_root">Dosja kryesore</string>
+    <string name="folder_picker_use">✓  Përdor këtë dosje</string>
+    <string name="folder_picker_up">↑  Një nivel më lart</string>
+    <string name="folder_picker_folder">›  %s</string>
+    <string name="folder_picker_empty">Nuk ka më nëndosje</string>
+    <string name="folder_picker_max_depth">U arrit thellësia maksimale (%d nivele)</string>
+    <string name="folder_picker_error">Dosjet nuk mund të ngarkoheshin: %s</string>
+    <string name="settings_remote_setup">Konfigurimi me telefon</string>
+    <string name="remote_title">Konfigurimi me telefon</string>
+    <string name="remote_hint">Lidheni telefonin me të njëjtin rrjet Wi-Fi, skanoni kodin QR me kamerën dhe shkruani aty cilësimet.</string>
+    <string name="remote_no_network">Nuk ka lidhje me rrjetin. Lidheni televizorin me rrjetin.</string>
+    <string name="remote_failed">Konfigurimi nuk mund të niste.</string>
+    <string name="settings_test_connection">Testo lidhjen</string>
+    <string name="test_running">Po testohet…</string>
+    <string name="test_ok">U gjetën %1$d skedarë (%2$d imazhe, %3$d video)</string>
+    <string name="test_failed">Dështoi: %s</string>
+    <string name="test_no_url">Shkruani së pari burimin</string>
+    <string name="settings_transition">Efekti i kalimit</string>
+    <string name="settings_backdrop">Sfondi pas imazheve</string>
+    <string name="backdrop_zoom">I zmadhuar dhe i turbullt</string>
+    <string name="backdrop_mirror">I pasqyruar dhe i turbullt</string>
+    <string name="settings_orientation">Orientimi i ekranit</string>
+    <string name="settings_theme">Tema e aplikacionit</string>
+    <string name="settings_language">Gjuha</string>
+    <string name="language_auto">Automatike</string>
+    <string name="orientation_auto">Automatik (vetëm pajisje celulare)</string>
+    <string name="orientation_landscape">Horizontal</string>
+    <string name="orientation_90">I rrotulluar 90°</string>
+    <string name="orientation_180">I rrotulluar 180°</string>
+    <string name="orientation_270">I rrotulluar 270°</string>
+    <string name="theme_light">E çelët</string>
+    <string name="theme_dark">E errët</string>
+    <string name="cache_clear">Pastro memorien e fshehtë</string>
+    <string name="button_cancel">Anulo</string>
+    <string name="button_save">Ruaj</string>
+    <string name="button_close">Mbyll</string>
+    <string name="error_no_base_url">Ende nuk është caktuar asnjë burim.\n\nShtypni tastin Prapa ose prekni këtu, shkruani PIN-in dhe hapni cilësimet.</string>
+    <string name="error_load_failed">Media nuk mund të ngarkohej: %s</string>
+    <string name="error_no_playable_media">Nuk u gjet media që mund të luhet</string>
+    <string name="error_offline">Nuk ka lidhje me rrjetin</string>
+    <string name="error_no_media">Në dosje nuk u gjetën imazhe ose video</string>
+    <string name="error_blocked">Serveri dërgoi një faqe uebi në vend të skedarit (kufizim qasjeje ose shkarkimi)</string>
+    <string name="error_drive_link">Nuk u gjet ID e dosjes së Google Drive</string>
+    <string name="error_drive_folder">Dosja e Drive nuk u gjet ose nuk është ndarë me të gjithë ata që kanë lidhjen</string>
+    <string name="error_listing">Lista e dosjes nuk është e disponueshme në server</string>
+    <string name="foreground_service_notification_text">Sinjalistika dixhitale po funksionon në sfond</string>
+    <string name="foreground_service_channel_name">Shërbimi i sinjalistikës dixhitale TVSig</string>
+    <string name="foreground_service_channel_description">E mban në funksionim aplikacionin e sinjalistikës dixhitale TVSig</string>
+    <string-array name="transition_options">
+        <item>Asnjë</item>
+        <item>Zbehje</item>
+        <item>Rrëshqit majtas</item>
+        <item>Rrëshqit djathtas</item>
+        <item>Rrëshqit lart</item>
+        <item>Rrëshqit poshtë</item>
+        <item>Zmadho</item>
+        <item>Zvogëlo</item>
+        <item>Në mënyrë të rastësishme</item>
+    </string-array>
+    <string name="settings_section_updates">Përditësimet</string>
+    <string name="update_installed_version">Versioni i instaluar: %s</string>
+    <string name="settings_check_update">Kontrollo për përditësime</string>
+    <string name="update_checking">Po kontrollohet …</string>
+    <string name="update_available">Përditësim i disponueshëm: %s</string>
+    <string name="update_current">Është instaluar versioni më i fundit (%s)</string>
+    <string name="update_none">Nuk u gjet asnjë botim</string>
+    <string name="update_check_failed">Nuk mund të kontrolloheshin përditësimet: %s</string>
+    <string name="settings_install_update">Instalo versionin %s</string>
+    <string name="update_downloading">Po shkarkohet … %d%%</string>
+    <string name="update_verifying">Po verifikohet shkarkimi …</string>
+    <string name="update_installing">Po instalohet … aplikacioni rinis pas kësaj</string>
+    <string name="update_needs_permission">Lejoni TVSig të instalojë aplikacione në ekranin tjetër, pastaj shtypni sërish Instalo</string>
+    <string name="update_failed">Përditësimi dështoi: %s</string>
+    <string name="update_debug_build">Përditësimet janë të disponueshme vetëm në versionin përfundimtar të aplikacionit</string>
+    <string name="update_error_network">Nuk ka lidhje me GitHub</string>
+    <string name="update_error_no_apk">Botimi nuk ka skedar APK</string>
+    <string name="update_error_no_checksum">Botimi nuk ka skedar të shumës kontrolluese, përditësimi nuk do të instalohet</string>
+    <string name="update_error_checksum">Shuma kontrolluese e shkarkimit nuk përputhet, përditësimi nuk do të instalohet</string>
+    <string name="update_error_insecure">Adresa e shkarkimit nuk është e sigurt</string>
+    <string name="update_error_too_large">Skedari i përditësimit është i papritur i madh</string>
+    <string name="update_error_storage">Nuk ka hapësirë të mjaftueshme ruajtjeje</string>
+</resources>

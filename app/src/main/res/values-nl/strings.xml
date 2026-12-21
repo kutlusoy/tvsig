@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_title">Over TVSig</string>
+    <string name="about_version">Versie: %1$s (%2$d)</string>
+    <string name="about_author">Auteur: %s</string>
+    <string name="about_repo">Repository: %s</string>
+    <string name="about_license">Licentie: MIT</string>
+    <string name="about_contact">Contact: %s</string>
+    <string name="pin_enter">Voer de pincode in</string>
+    <string name="pin_incorrect">Onjuiste pincode</string>
+    <string name="button_exit">Afsluiten</string>
+    <string name="button_change_pin">Pincode wijzigen</string>
+    <string name="pin_changed">Pincode gewijzigd</string>
+    <string name="pin_current">Huidige pincode</string>
+    <string name="pin_new">Nieuwe pincode</string>
+    <string name="pin_confirm_new">Bevestig de nieuwe pincode</string>
+    <string name="error_pins_dont_match">De pincodes komen niet overeen</string>
+    <string name="settings_title">Instellingen</string>
+    <string name="settings_base_url">Basis-URL van de webserver</string>
+    <string name="settings_base_url_helper">bijv. https://example.com/signage</string>
+    <string name="settings_drive_id">ID van de hoofdmap in Drive</string>
+    <string name="settings_drive_id_helper">De ID staat in de maplink na /folders/</string>
+    <string name="settings_source_type">Type bron</string>
+    <string name="source_web">Webserver</string>
+    <string name="source_drive">Google Drive</string>
+    <string name="settings_folder_helper">Kan uit een lijst worden gekozen met \"Map kiezen\"</string>
+    <string name="settings_subfolder">Map (pad)</string>
+    <string name="settings_delay">Weergavetijd per afbeelding</string>
+    <string name="settings_carousel">Carrouseltijd vóór de video\'s</string>
+    <string name="option_previous">Vorige waarde</string>
+    <string name="option_next">Volgende waarde</string>
+    <string name="seconds_format">%d seconden</string>
+    <string name="minutes_format">%d minuten</string>
+    <string name="carousel_off">Uit</string>
+    <string name="settings_remote_hint">Pijl links en rechts wijzigen de waarde, OK gaat verder, Terug annuleert.</string>
+    <string name="settings_section_source">Bron</string>
+    <string name="settings_section_playback">Weergave</string>
+    <string name="settings_section_display">Scherm</string>
+    <string name="settings_section_security">Beveiliging en onderhoud</string>
+    <string name="settings_pick_folder">Map kiezen</string>
+    <string name="folder_picker_title">Kies een map</string>
+    <string name="folder_picker_loading">Mappen laden…</string>
+    <string name="folder_picker_root">Hoofdmap</string>
+    <string name="folder_picker_use">✓  Deze map gebruiken</string>
+    <string name="folder_picker_up">↑  Een niveau omhoog</string>
+    <string name="folder_picker_folder">›  %s</string>
+    <string name="folder_picker_empty">Geen submappen meer</string>
+    <string name="folder_picker_max_depth">Maximale diepte bereikt (%d niveaus)</string>
+    <string name="folder_picker_error">Mappen konden niet worden geladen: %s</string>
+    <string name="settings_remote_setup">Instellen met een smartphone</string>
+    <string name="remote_title">Instellen met een smartphone</string>
+    <string name="remote_hint">Verbind de smartphone met hetzelfde wifi-netwerk, scan de QR-code met de camera en voer daar de instellingen in.</string>
+    <string name="remote_no_network">Geen netwerkverbinding. Verbind de tv met het netwerk.</string>
+    <string name="remote_failed">De installatie kon niet worden gestart.</string>
+    <string name="settings_test_connection">Verbinding testen</string>
+    <string name="test_running">Testen…</string>
+    <string name="test_ok">%1$d bestanden gevonden (%2$d afbeeldingen, %3$d video\'s)</string>
+    <string name="test_failed">Mislukt: %s</string>
+    <string name="test_no_url">Voer eerst de bron in</string>
+    <string name="settings_transition">Overgangseffect</string>
+    <string name="settings_backdrop">Achtergrond achter afbeeldingen</string>
+    <string name="backdrop_zoom">Ingezoomd en vervaagd</string>
+    <string name="backdrop_mirror">Gespiegeld en vervaagd</string>
+    <string name="settings_orientation">Schermoriëntatie</string>
+    <string name="settings_theme">Thema van de app</string>
+    <string name="settings_language">Taal</string>
+    <string name="language_auto">Automatisch</string>
+    <string name="orientation_auto">Automatisch (alleen mobiel)</string>
+    <string name="orientation_landscape">Liggend</string>
+    <string name="orientation_90">90° gedraaid</string>
+    <string name="orientation_180">180° gedraaid</string>
+    <string name="orientation_270">270° gedraaid</string>
+    <string name="theme_light">Licht</string>
+    <string name="theme_dark">Donker</string>
+    <string name="cache_clear">Cache wissen</string>
+    <string name="button_cancel">Annuleren</string>
+    <string name="button_save">Opslaan</string>
+    <string name="button_close">Sluiten</string>
+    <string name="error_no_base_url">Er is nog geen bron ingesteld.\n\nDruk op de toets Terug of tik hier, voer de pincode in en open de instellingen.</string>
+    <string name="error_load_failed">Media kon niet worden geladen: %s</string>
+    <string name="error_no_playable_media">Geen afspeelbare media gevonden</string>
+    <string name="error_offline">Geen netwerkverbinding</string>
+    <string name="error_no_media">Geen afbeeldingen of video\'s gevonden in de map</string>
+    <string name="error_blocked">De server stuurde een webpagina in plaats van het bestand (toegangs- of downloadlimiet)</string>
+    <string name="error_drive_link">Geen ID van een Google Drive-map gevonden</string>
+    <string name="error_drive_folder">Drive-map niet gevonden of niet gedeeld met iedereen met de link</string>
+    <string name="error_listing">De maplijst is niet beschikbaar op de server</string>
+    <string name="foreground_service_notification_text">Digital signage draait op de achtergrond</string>
+    <string name="foreground_service_channel_name">TVSig Signage-service</string>
+    <string name="foreground_service_channel_description">Houdt de TVSig Signage-app draaiende</string>
+    <string-array name="transition_options">
+        <item>Geen</item>
+        <item>Vervagen</item>
+        <item>Naar links schuiven</item>
+        <item>Naar rechts schuiven</item>
+        <item>Omhoog schuiven</item>
+        <item>Omlaag schuiven</item>
+        <item>Inzoomen</item>
+        <item>Uitzoomen</item>
+        <item>Willekeurig</item>
+    </string-array>
+    <string name="settings_section_updates">Updates</string>
+    <string name="update_installed_version">Geïnstalleerde versie: %s</string>
+    <string name="settings_check_update">Controleren op updates</string>
+    <string name="update_checking">Controleren …</string>
+    <string name="update_available">Update beschikbaar: %s</string>
+    <string name="update_current">De nieuwste versie is geïnstalleerd (%s)</string>
+    <string name="update_none">Geen release gevonden</string>
+    <string name="update_check_failed">Kon niet op updates controleren: %s</string>
+    <string name="settings_install_update">Versie %s installeren</string>
+    <string name="update_downloading">Downloaden … %d%%</string>
+    <string name="update_verifying">Download controleren …</string>
+    <string name="update_installing">Installeren … de app start daarna opnieuw</string>
+    <string name="update_needs_permission">Sta TVSig toe apps te installeren op het volgende scherm en druk dan opnieuw op Installeren</string>
+    <string name="update_failed">Update mislukt: %s</string>
+    <string name="update_debug_build">Updates zijn alleen beschikbaar in de releaseversie van de app</string>
+    <string name="update_error_network">Geen verbinding met GitHub</string>
+    <string name="update_error_no_apk">De release bevat geen APK-bestand</string>
+    <string name="update_error_no_checksum">De release bevat geen checksumbestand, de update wordt niet geïnstalleerd</string>
+    <string name="update_error_checksum">De checksum van de download komt niet overeen, de update wordt niet geïnstalleerd</string>
+    <string name="update_error_insecure">Het downloadadres is niet veilig</string>
+    <string name="update_error_too_large">Het updatebestand is onverwacht groot</string>
+    <string name="update_error_storage">Onvoldoende opslagruimte</string>
+</resources>

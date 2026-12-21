@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_title">Despre TVSig</string>
+    <string name="about_version">Versiune: %1$s (%2$d)</string>
+    <string name="about_author">Autor: %s</string>
+    <string name="about_repo">Depozit: %s</string>
+    <string name="about_license">Licență: MIT</string>
+    <string name="about_contact">Contact: %s</string>
+    <string name="pin_enter">Introduceți codul PIN</string>
+    <string name="pin_incorrect">Cod PIN greșit</string>
+    <string name="button_exit">Ieșire</string>
+    <string name="button_change_pin">Schimbă PIN-ul</string>
+    <string name="pin_changed">PIN-ul a fost schimbat</string>
+    <string name="pin_current">PIN curent</string>
+    <string name="pin_new">PIN nou</string>
+    <string name="pin_confirm_new">Confirmați noul PIN</string>
+    <string name="error_pins_dont_match">Codurile PIN nu se potrivesc</string>
+    <string name="settings_title">Setări</string>
+    <string name="settings_base_url">URL de bază al serverului web</string>
+    <string name="settings_base_url_helper">de ex. https://example.com/signage</string>
+    <string name="settings_drive_id">ID-ul folderului principal din Drive</string>
+    <string name="settings_drive_id_helper">ID-ul se află în linkul folderului, după /folders/</string>
+    <string name="settings_source_type">Tipul sursei</string>
+    <string name="source_web">Server web</string>
+    <string name="source_drive">Google Drive</string>
+    <string name="settings_folder_helper">Poate fi ales dintr-o listă cu „Alege folderul”</string>
+    <string name="settings_subfolder">Folder (cale)</string>
+    <string name="settings_delay">Durata afișării pe imagine</string>
+    <string name="settings_carousel">Durata carusel înainte de videoclipuri</string>
+    <string name="option_previous">Valoarea anterioară</string>
+    <string name="option_next">Valoarea următoare</string>
+    <string name="seconds_format">%d secunde</string>
+    <string name="minutes_format">%d minute</string>
+    <string name="carousel_off">Dezactivat</string>
+    <string name="settings_remote_hint">Săgețile stânga și dreapta schimbă valoarea, OK merge mai departe, Înapoi anulează.</string>
+    <string name="settings_section_source">Sursă</string>
+    <string name="settings_section_playback">Redare</string>
+    <string name="settings_section_display">Ecran</string>
+    <string name="settings_section_security">Securitate și întreținere</string>
+    <string name="settings_pick_folder">Alege folderul</string>
+    <string name="folder_picker_title">Alegeți un folder</string>
+    <string name="folder_picker_loading">Se încarcă folderele…</string>
+    <string name="folder_picker_root">Folder principal</string>
+    <string name="folder_picker_use">✓  Folosește acest folder</string>
+    <string name="folder_picker_up">↑  Un nivel mai sus</string>
+    <string name="folder_picker_folder">›  %s</string>
+    <string name="folder_picker_empty">Nu mai există subfoldere</string>
+    <string name="folder_picker_max_depth">Adâncimea maximă a fost atinsă (%d niveluri)</string>
+    <string name="folder_picker_error">Folderele nu au putut fi încărcate: %s</string>
+    <string name="settings_remote_setup">Configurare cu smartphone-ul</string>
+    <string name="remote_title">Configurare cu smartphone-ul</string>
+    <string name="remote_hint">Conectați smartphone-ul la aceeași rețea Wi-Fi, scanați codul QR cu camera și introduceți acolo setările.</string>
+    <string name="remote_no_network">Nu există conexiune la rețea. Conectați televizorul la rețea.</string>
+    <string name="remote_failed">Configurarea nu a putut fi pornită.</string>
+    <string name="settings_test_connection">Testează conexiunea</string>
+    <string name="test_running">Se testează…</string>
+    <string name="test_ok">%1$d fișiere găsite (%2$d imagini, %3$d videoclipuri)</string>
+    <string name="test_failed">Eșuat: %s</string>
+    <string name="test_no_url">Introduceți mai întâi sursa</string>
+    <string name="settings_transition">Efect de tranziție</string>
+    <string name="settings_backdrop">Fundal în spatele imaginilor</string>
+    <string name="backdrop_zoom">Mărit și estompat</string>
+    <string name="backdrop_mirror">În oglindă și estompat</string>
+    <string name="settings_orientation">Orientarea ecranului</string>
+    <string name="settings_theme">Tema aplicației</string>
+    <string name="settings_language">Limba</string>
+    <string name="language_auto">Automat</string>
+    <string name="orientation_auto">Automată (doar dispozitive mobile)</string>
+    <string name="orientation_landscape">Orizontal</string>
+    <string name="orientation_90">Rotit cu 90°</string>
+    <string name="orientation_180">Rotit cu 180°</string>
+    <string name="orientation_270">Rotit cu 270°</string>
+    <string name="theme_light">Luminoasă</string>
+    <string name="theme_dark">Întunecată</string>
+    <string name="cache_clear">Golește memoria cache</string>
+    <string name="button_cancel">Anulează</string>
+    <string name="button_save">Salvează</string>
+    <string name="button_close">Închide</string>
+    <string name="error_no_base_url">Nicio sursă nu a fost configurată încă.\n\nApăsați tasta Înapoi sau atingeți aici, introduceți PIN-ul și deschideți setările.</string>
+    <string name="error_load_failed">Fișierul media nu a putut fi încărcat: %s</string>
+    <string name="error_no_playable_media">Nu s-a găsit niciun fișier media care poate fi redat</string>
+    <string name="error_offline">Nu există conexiune la rețea</string>
+    <string name="error_no_media">Nu s-au găsit imagini sau videoclipuri în folder</string>
+    <string name="error_blocked">Serverul a trimis o pagină web în loc de fișier (limită de acces sau de descărcare)</string>
+    <string name="error_drive_link">Nu s-a găsit ID-ul unui folder Google Drive</string>
+    <string name="error_drive_folder">Folderul Drive nu a fost găsit sau nu este partajat cu toți cei care au linkul</string>
+    <string name="error_listing">Lista folderului nu este disponibilă pe server</string>
+    <string name="foreground_service_notification_text">Afișajul digital rulează în fundal</string>
+    <string name="foreground_service_channel_name">Serviciul de afișaj digital TVSig</string>
+    <string name="foreground_service_channel_description">Menține în funcțiune aplicația de afișaj digital TVSig</string>
+    <string-array name="transition_options">
+        <item>Fără</item>
+        <item>Estompare</item>
+        <item>Glisare la stânga</item>
+        <item>Glisare la dreapta</item>
+        <item>Glisare în sus</item>
+        <item>Glisare în jos</item>
+        <item>Mărire</item>
+        <item>Micșorare</item>
+        <item>Aleator</item>
+    </string-array>
+    <string name="settings_section_updates">Actualizări</string>
+    <string name="update_installed_version">Versiune instalată: %s</string>
+    <string name="settings_check_update">Caută actualizări</string>
+    <string name="update_checking">Se verifică …</string>
+    <string name="update_available">Actualizare disponibilă: %s</string>
+    <string name="update_current">Este instalată cea mai recentă versiune (%s)</string>
+    <string name="update_none">Nu s-a găsit nicio versiune publicată</string>
+    <string name="update_check_failed">Nu s-au putut căuta actualizări: %s</string>
+    <string name="settings_install_update">Instalează versiunea %s</string>
+    <string name="update_downloading">Se descarcă … %d%%</string>
+    <string name="update_verifying">Se verifică fișierul descărcat …</string>
+    <string name="update_installing">Se instalează … aplicația repornește după aceea</string>
+    <string name="update_needs_permission">Permiteți TVSig să instaleze aplicații pe ecranul următor, apoi apăsați din nou Instalează</string>
+    <string name="update_failed">Actualizarea a eșuat: %s</string>
+    <string name="update_debug_build">Actualizările sunt disponibile doar în versiunea finală a aplicației</string>
+    <string name="update_error_network">Nu există conexiune la GitHub</string>
+    <string name="update_error_no_apk">Versiunea publicată nu conține un fișier APK</string>
+    <string name="update_error_no_checksum">Versiunea publicată nu conține un fișier cu suma de control, actualizarea nu va fi instalată</string>
+    <string name="update_error_checksum">Suma de control a fișierului descărcat nu se potrivește, actualizarea nu va fi instalată</string>
+    <string name="update_error_insecure">Adresa de descărcare nu este sigură</string>
+    <string name="update_error_too_large">Fișierul de actualizare este neașteptat de mare</string>
+    <string name="update_error_storage">Nu există suficient spațiu de stocare liber</string>
+</resources>

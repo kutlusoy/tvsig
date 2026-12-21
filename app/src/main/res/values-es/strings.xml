@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_title">Acerca de TVSig</string>
+    <string name="about_version">Versión: %1$s (%2$d)</string>
+    <string name="about_author">Autor: %s</string>
+    <string name="about_repo">Repositorio: %s</string>
+    <string name="about_license">Licencia: MIT</string>
+    <string name="about_contact">Contacto: %s</string>
+    <string name="pin_enter">Introduce el PIN</string>
+    <string name="pin_incorrect">PIN incorrecto</string>
+    <string name="button_exit">Salir</string>
+    <string name="button_change_pin">Cambiar PIN</string>
+    <string name="pin_changed">PIN cambiado</string>
+    <string name="pin_current">PIN actual</string>
+    <string name="pin_new">PIN nuevo</string>
+    <string name="pin_confirm_new">Confirma el PIN nuevo</string>
+    <string name="error_pins_dont_match">Los PIN no coinciden</string>
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_base_url">URL base del servidor web</string>
+    <string name="settings_base_url_helper">p. ej. https://example.com/signage</string>
+    <string name="settings_drive_id">ID de la carpeta principal de Drive</string>
+    <string name="settings_drive_id_helper">El ID está en el enlace de la carpeta, después de /folders/</string>
+    <string name="settings_source_type">Tipo de fuente</string>
+    <string name="source_web">Servidor web</string>
+    <string name="source_drive">Google Drive</string>
+    <string name="settings_folder_helper">Se puede elegir de una lista con \"Elegir carpeta\"</string>
+    <string name="settings_subfolder">Carpeta (ruta)</string>
+    <string name="settings_delay">Tiempo de visualización por imagen</string>
+    <string name="settings_carousel">Tiempo de carrusel antes de los vídeos</string>
+    <string name="option_previous">Valor anterior</string>
+    <string name="option_next">Valor siguiente</string>
+    <string name="seconds_format">%d segundos</string>
+    <string name="minutes_format">%d minutos</string>
+    <string name="carousel_off">Desactivado</string>
+    <string name="settings_remote_hint">Las flechas izquierda y derecha cambian el valor, OK avanza, Atrás cancela.</string>
+    <string name="settings_section_source">Fuente</string>
+    <string name="settings_section_playback">Reproducción</string>
+    <string name="settings_section_display">Pantalla</string>
+    <string name="settings_section_security">Seguridad y mantenimiento</string>
+    <string name="settings_pick_folder">Elegir carpeta</string>
+    <string name="folder_picker_title">Elige una carpeta</string>
+    <string name="folder_picker_loading">Cargando carpetas…</string>
+    <string name="folder_picker_root">Carpeta principal</string>
+    <string name="folder_picker_use">✓  Usar esta carpeta</string>
+    <string name="folder_picker_up">↑  Subir un nivel</string>
+    <string name="folder_picker_folder">›  %s</string>
+    <string name="folder_picker_empty">No hay más subcarpetas</string>
+    <string name="folder_picker_max_depth">Profundidad máxima alcanzada (%d niveles)</string>
+    <string name="folder_picker_error">No se pudieron cargar las carpetas: %s</string>
+    <string name="settings_remote_setup">Configurar con el smartphone</string>
+    <string name="remote_title">Configurar con el smartphone</string>
+    <string name="remote_hint">Conecta el smartphone a la misma red Wi-Fi, escanea el código QR con la cámara e introduce allí los ajustes.</string>
+    <string name="remote_no_network">Sin conexión de red. Conecta el televisor a la red.</string>
+    <string name="remote_failed">No se pudo iniciar la configuración.</string>
+    <string name="settings_test_connection">Probar conexión</string>
+    <string name="test_running">Probando…</string>
+    <string name="test_ok">%1$d archivos encontrados (%2$d imágenes, %3$d vídeos)</string>
+    <string name="test_failed">Error: %s</string>
+    <string name="test_no_url">Introduce primero la fuente</string>
+    <string name="settings_transition">Efecto de transición</string>
+    <string name="settings_backdrop">Fondo detrás de las imágenes</string>
+    <string name="backdrop_zoom">Ampliado y desenfocado</string>
+    <string name="backdrop_mirror">Reflejado y desenfocado</string>
+    <string name="settings_orientation">Orientación de la pantalla</string>
+    <string name="settings_theme">Tema de la aplicación</string>
+    <string name="settings_language">Idioma</string>
+    <string name="language_auto">Automático</string>
+    <string name="orientation_auto">Automática (solo móviles)</string>
+    <string name="orientation_landscape">Horizontal</string>
+    <string name="orientation_90">Girado 90°</string>
+    <string name="orientation_180">Girado 180°</string>
+    <string name="orientation_270">Girado 270°</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="cache_clear">Borrar caché</string>
+    <string name="button_cancel">Cancelar</string>
+    <string name="button_save">Guardar</string>
+    <string name="button_close">Cerrar</string>
+    <string name="error_no_base_url">Todavía no se ha configurado ninguna fuente.\n\nPulsa la tecla Atrás o toca aquí, introduce el PIN y abre los ajustes.</string>
+    <string name="error_load_failed">No se pudo cargar el contenido: %s</string>
+    <string name="error_no_playable_media">No se encontró contenido reproducible</string>
+    <string name="error_offline">Sin conexión de red</string>
+    <string name="error_no_media">No hay imágenes ni vídeos en la carpeta</string>
+    <string name="error_blocked">El servidor envió una página web en lugar del archivo (límite de acceso o de descarga)</string>
+    <string name="error_drive_link">No se encontró el ID de la carpeta de Google Drive</string>
+    <string name="error_drive_folder">Carpeta de Drive no encontrada o no compartida con todos los que tienen el enlace</string>
+    <string name="error_listing">El listado de la carpeta no está disponible en el servidor</string>
+    <string name="foreground_service_notification_text">La cartelería se está ejecutando en segundo plano</string>
+    <string name="foreground_service_channel_name">Servicio de cartelería TVSig</string>
+    <string name="foreground_service_channel_description">Mantiene en ejecución la aplicación de cartelería TVSig</string>
+    <string-array name="transition_options">
+        <item>Ninguno</item>
+        <item>Fundido</item>
+        <item>Deslizar a la izquierda</item>
+        <item>Deslizar a la derecha</item>
+        <item>Deslizar hacia arriba</item>
+        <item>Deslizar hacia abajo</item>
+        <item>Acercar</item>
+        <item>Alejar</item>
+        <item>Aleatorio</item>
+    </string-array>
+    <string name="settings_section_updates">Actualizaciones</string>
+    <string name="update_installed_version">Versión instalada: %s</string>
+    <string name="settings_check_update">Buscar actualizaciones</string>
+    <string name="update_checking">Comprobando …</string>
+    <string name="update_available">Actualización disponible: %s</string>
+    <string name="update_current">La última versión está instalada (%s)</string>
+    <string name="update_none">No se encontró ninguna versión publicada</string>
+    <string name="update_check_failed">No se pudo buscar actualizaciones: %s</string>
+    <string name="settings_install_update">Instalar la versión %s</string>
+    <string name="update_downloading">Descargando … %d%%</string>
+    <string name="update_verifying">Verificando la descarga …</string>
+    <string name="update_installing">Instalando … la aplicación se reinicia después</string>
+    <string name="update_needs_permission">Permite que TVSig instale aplicaciones en la siguiente pantalla y pulsa de nuevo Instalar</string>
+    <string name="update_failed">Error en la actualización: %s</string>
+    <string name="update_debug_build">Las actualizaciones solo están disponibles en la aplicación de versión final</string>
+    <string name="update_error_network">Sin conexión con GitHub</string>
+    <string name="update_error_no_apk">La versión publicada no tiene archivo APK</string>
+    <string name="update_error_no_checksum">La versión publicada no tiene archivo de suma de verificación, la actualización no se instala</string>
+    <string name="update_error_checksum">La suma de verificación de la descarga no coincide, la actualización no se instala</string>
+    <string name="update_error_insecure">La dirección de descarga no es segura</string>
+    <string name="update_error_too_large">El archivo de actualización es inesperadamente grande</string>
+    <string name="update_error_storage">No hay suficiente espacio de almacenamiento</string>
+</resources>

@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_title">O aplikacji TVSig</string>
+    <string name="about_version">Wersja: %1$s (%2$d)</string>
+    <string name="about_author">Autor: %s</string>
+    <string name="about_repo">Repozytorium: %s</string>
+    <string name="about_license">Licencja: MIT</string>
+    <string name="about_contact">Kontakt: %s</string>
+    <string name="pin_enter">Wpisz PIN</string>
+    <string name="pin_incorrect">Nieprawidłowy PIN</string>
+    <string name="button_exit">Zakończ</string>
+    <string name="button_change_pin">Zmień PIN</string>
+    <string name="pin_changed">PIN został zmieniony</string>
+    <string name="pin_current">Aktualny PIN</string>
+    <string name="pin_new">Nowy PIN</string>
+    <string name="pin_confirm_new">Potwierdź nowy PIN</string>
+    <string name="error_pins_dont_match">Kody PIN nie są zgodne</string>
+    <string name="settings_title">Ustawienia</string>
+    <string name="settings_base_url">Podstawowy adres URL serwera WWW</string>
+    <string name="settings_base_url_helper">np. https://example.com/signage</string>
+    <string name="settings_drive_id">Identyfikator głównego folderu Dysku</string>
+    <string name="settings_drive_id_helper">Identyfikator znajduje się w linku do folderu po /folders/</string>
+    <string name="settings_source_type">Typ źródła</string>
+    <string name="source_web">Serwer WWW</string>
+    <string name="source_drive">Dysk Google</string>
+    <string name="settings_folder_helper">Można wybrać z listy przyciskiem \"Wybierz folder\"</string>
+    <string name="settings_subfolder">Folder (ścieżka)</string>
+    <string name="settings_delay">Czas wyświetlania obrazu</string>
+    <string name="settings_carousel">Czas karuzeli przed filmami</string>
+    <string name="option_previous">Poprzednia wartość</string>
+    <string name="option_next">Następna wartość</string>
+    <string name="seconds_format">%d sekund</string>
+    <string name="minutes_format">%d minut</string>
+    <string name="carousel_off">Wyłączone</string>
+    <string name="settings_remote_hint">Strzałki w lewo i w prawo zmieniają wartość, OK przechodzi dalej, Wstecz anuluje.</string>
+    <string name="settings_section_source">Źródło</string>
+    <string name="settings_section_playback">Odtwarzanie</string>
+    <string name="settings_section_display">Ekran</string>
+    <string name="settings_section_security">Bezpieczeństwo i konserwacja</string>
+    <string name="settings_pick_folder">Wybierz folder</string>
+    <string name="folder_picker_title">Wybierz folder</string>
+    <string name="folder_picker_loading">Ładowanie folderów…</string>
+    <string name="folder_picker_root">Folder główny</string>
+    <string name="folder_picker_use">✓  Użyj tego folderu</string>
+    <string name="folder_picker_up">↑  Poziom wyżej</string>
+    <string name="folder_picker_folder">›  %s</string>
+    <string name="folder_picker_empty">Brak kolejnych podfolderów</string>
+    <string name="folder_picker_max_depth">Osiągnięto maksymalną głębokość (%d poziomów)</string>
+    <string name="folder_picker_error">Nie udało się załadować folderów: %s</string>
+    <string name="settings_remote_setup">Konfiguracja przez smartfon</string>
+    <string name="remote_title">Konfiguracja przez smartfon</string>
+    <string name="remote_hint">Połącz smartfon z tą samą siecią Wi-Fi, zeskanuj kod QR aparatem i wprowadź tam ustawienia.</string>
+    <string name="remote_no_network">Brak połączenia z siecią. Połącz telewizor z siecią.</string>
+    <string name="remote_failed">Nie udało się uruchomić konfiguracji.</string>
+    <string name="settings_test_connection">Testuj połączenie</string>
+    <string name="test_running">Testowanie…</string>
+    <string name="test_ok">Znaleziono plików: %1$d (obrazy: %2$d, filmy: %3$d)</string>
+    <string name="test_failed">Niepowodzenie: %s</string>
+    <string name="test_no_url">Najpierw wpisz źródło</string>
+    <string name="settings_transition">Efekt przejścia</string>
+    <string name="settings_backdrop">Tło za obrazami</string>
+    <string name="backdrop_zoom">Powiększone i rozmyte</string>
+    <string name="backdrop_mirror">Odbite i rozmyte</string>
+    <string name="settings_orientation">Orientacja ekranu</string>
+    <string name="settings_theme">Motyw aplikacji</string>
+    <string name="settings_language">Język</string>
+    <string name="language_auto">Automatycznie</string>
+    <string name="orientation_auto">Automatyczna (tylko urządzenia mobilne)</string>
+    <string name="orientation_landscape">Pozioma</string>
+    <string name="orientation_90">Obrót o 90°</string>
+    <string name="orientation_180">Obrót o 180°</string>
+    <string name="orientation_270">Obrót o 270°</string>
+    <string name="theme_light">Jasny</string>
+    <string name="theme_dark">Ciemny</string>
+    <string name="cache_clear">Wyczyść pamięć podręczną</string>
+    <string name="button_cancel">Anuluj</string>
+    <string name="button_save">Zapisz</string>
+    <string name="button_close">Zamknij</string>
+    <string name="error_no_base_url">Nie skonfigurowano jeszcze żadnego źródła.\n\nNaciśnij przycisk Wstecz lub dotknij tutaj, wpisz PIN i otwórz ustawienia.</string>
+    <string name="error_load_failed">Nie udało się załadować multimediów: %s</string>
+    <string name="error_no_playable_media">Nie znaleziono multimediów do odtworzenia</string>
+    <string name="error_offline">Brak połączenia z siecią</string>
+    <string name="error_no_media">W folderze nie znaleziono obrazów ani filmów</string>
+    <string name="error_blocked">Serwer wysłał stronę WWW zamiast pliku (limit dostępu lub pobierania)</string>
+    <string name="error_drive_link">Nie znaleziono identyfikatora folderu Dysku Google</string>
+    <string name="error_drive_folder">Nie znaleziono folderu Dysku lub nie jest udostępniony wszystkim, którzy mają link</string>
+    <string name="error_listing">Lista plików folderu jest niedostępna na serwerze</string>
+    <string name="foreground_service_notification_text">Sygnalizacja cyfrowa działa w tle</string>
+    <string name="foreground_service_channel_name">Usługa sygnalizacji cyfrowej TVSig</string>
+    <string name="foreground_service_channel_description">Utrzymuje działanie aplikacji sygnalizacji cyfrowej TVSig</string>
+    <string-array name="transition_options">
+        <item>Brak</item>
+        <item>Zanikanie</item>
+        <item>Przesunięcie w lewo</item>
+        <item>Przesunięcie w prawo</item>
+        <item>Przesunięcie w górę</item>
+        <item>Przesunięcie w dół</item>
+        <item>Przybliżenie</item>
+        <item>Oddalenie</item>
+        <item>Losowo</item>
+    </string-array>
+    <string name="settings_section_updates">Aktualizacje</string>
+    <string name="update_installed_version">Zainstalowana wersja: %s</string>
+    <string name="settings_check_update">Sprawdź aktualizacje</string>
+    <string name="update_checking">Sprawdzanie …</string>
+    <string name="update_available">Dostępna aktualizacja: %s</string>
+    <string name="update_current">Zainstalowana jest najnowsza wersja (%s)</string>
+    <string name="update_none">Nie znaleziono wydania</string>
+    <string name="update_check_failed">Nie udało się sprawdzić aktualizacji: %s</string>
+    <string name="settings_install_update">Zainstaluj wersję %s</string>
+    <string name="update_downloading">Pobieranie … %d%%</string>
+    <string name="update_verifying">Weryfikowanie pobranego pliku …</string>
+    <string name="update_installing">Instalowanie … aplikacja uruchomi się potem ponownie</string>
+    <string name="update_needs_permission">Zezwól aplikacji TVSig na instalowanie aplikacji na następnym ekranie, a potem naciśnij Zainstaluj ponownie</string>
+    <string name="update_failed">Aktualizacja nie powiodła się: %s</string>
+    <string name="update_debug_build">Aktualizacje są dostępne tylko w wersji wydaniowej aplikacji</string>
+    <string name="update_error_network">Brak połączenia z GitHubem</string>
+    <string name="update_error_no_apk">Wydanie nie zawiera pliku APK</string>
+    <string name="update_error_no_checksum">Wydanie nie zawiera pliku sumy kontrolnej, aktualizacja nie zostanie zainstalowana</string>
+    <string name="update_error_checksum">Suma kontrolna pobranego pliku nie zgadza się, aktualizacja nie zostanie zainstalowana</string>
+    <string name="update_error_insecure">Adres pobierania nie jest bezpieczny</string>
+    <string name="update_error_too_large">Plik aktualizacji jest nieoczekiwanie duży</string>
+    <string name="update_error_storage">Za mało wolnego miejsca w pamięci</string>
+</resources>

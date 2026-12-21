@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_title">Σχετικά με το TVSig</string>
+    <string name="about_version">Έκδοση: %1$s (%2$d)</string>
+    <string name="about_author">Δημιουργός: %s</string>
+    <string name="about_repo">Αποθετήριο: %s</string>
+    <string name="about_license">Άδεια: MIT</string>
+    <string name="about_contact">Επικοινωνία: %s</string>
+    <string name="pin_enter">Εισαγάγετε το PIN</string>
+    <string name="pin_incorrect">Λάθος PIN</string>
+    <string name="button_exit">Έξοδος</string>
+    <string name="button_change_pin">Αλλαγή PIN</string>
+    <string name="pin_changed">Το PIN άλλαξε</string>
+    <string name="pin_current">Τρέχον PIN</string>
+    <string name="pin_new">Νέο PIN</string>
+    <string name="pin_confirm_new">Επιβεβαίωση νέου PIN</string>
+    <string name="error_pins_dont_match">Τα PIN δεν ταιριάζουν</string>
+    <string name="settings_title">Ρυθμίσεις</string>
+    <string name="settings_base_url">Βασικό URL του διακομιστή ιστού</string>
+    <string name="settings_base_url_helper">π.χ. https://example.com/signage</string>
+    <string name="settings_drive_id">ID του κύριου φακέλου Drive</string>
+    <string name="settings_drive_id_helper">Το ID βρίσκεται στον σύνδεσμο του φακέλου μετά το /folders/</string>
+    <string name="settings_source_type">Τύπος πηγής</string>
+    <string name="source_web">Διακομιστής ιστού</string>
+    <string name="source_drive">Google Drive</string>
+    <string name="settings_folder_helper">Μπορεί να επιλεγεί από λίστα με το \"Επιλογή φακέλου\"</string>
+    <string name="settings_subfolder">Φάκελος (διαδρομή)</string>
+    <string name="settings_delay">Χρόνος εμφάνισης ανά εικόνα</string>
+    <string name="settings_carousel">Χρόνος καρουζέλ πριν από τα βίντεο</string>
+    <string name="option_previous">Προηγούμενη τιμή</string>
+    <string name="option_next">Επόμενη τιμή</string>
+    <string name="seconds_format">%d δευτερόλεπτα</string>
+    <string name="minutes_format">%d λεπτά</string>
+    <string name="carousel_off">Ανενεργό</string>
+    <string name="settings_remote_hint">Τα αριστερά και δεξιά βέλη αλλάζουν την τιμή, το OK προχωρά, το Πίσω ακυρώνει.</string>
+    <string name="settings_section_source">Πηγή</string>
+    <string name="settings_section_playback">Αναπαραγωγή</string>
+    <string name="settings_section_display">Οθόνη</string>
+    <string name="settings_section_security">Ασφάλεια και συντήρηση</string>
+    <string name="settings_pick_folder">Επιλογή φακέλου</string>
+    <string name="folder_picker_title">Επιλέξτε φάκελο</string>
+    <string name="folder_picker_loading">Φόρτωση φακέλων…</string>
+    <string name="folder_picker_root">Κύριος φάκελος</string>
+    <string name="folder_picker_use">✓  Χρήση αυτού του φακέλου</string>
+    <string name="folder_picker_up">↑  Ένα επίπεδο πάνω</string>
+    <string name="folder_picker_folder">›  %s</string>
+    <string name="folder_picker_empty">Δεν υπάρχουν άλλοι υποφάκελοι</string>
+    <string name="folder_picker_max_depth">Επιτεύχθηκε το μέγιστο βάθος (%d επίπεδα)</string>
+    <string name="folder_picker_error">Δεν ήταν δυνατή η φόρτωση των φακέλων: %s</string>
+    <string name="settings_remote_setup">Ρύθμιση με smartphone</string>
+    <string name="remote_title">Ρύθμιση με smartphone</string>
+    <string name="remote_hint">Συνδέστε το smartphone στο ίδιο δίκτυο Wi-Fi, σαρώστε τον κωδικό QR με την κάμερα και εισαγάγετε εκεί τις ρυθμίσεις.</string>
+    <string name="remote_no_network">Δεν υπάρχει σύνδεση δικτύου. Συνδέστε την τηλεόραση στο δίκτυο.</string>
+    <string name="remote_failed">Δεν ήταν δυνατή η έναρξη της ρύθμισης.</string>
+    <string name="settings_test_connection">Δοκιμή σύνδεσης</string>
+    <string name="test_running">Δοκιμή…</string>
+    <string name="test_ok">Βρέθηκαν %1$d αρχεία (%2$d εικόνες, %3$d βίντεο)</string>
+    <string name="test_failed">Αποτυχία: %s</string>
+    <string name="test_no_url">Εισαγάγετε πρώτα την πηγή</string>
+    <string name="settings_transition">Εφέ μετάβασης</string>
+    <string name="settings_backdrop">Φόντο πίσω από τις εικόνες</string>
+    <string name="backdrop_zoom">Μεγεθυμένο και θολό</string>
+    <string name="backdrop_mirror">Κατοπτρικό και θολό</string>
+    <string name="settings_orientation">Προσανατολισμός οθόνης</string>
+    <string name="settings_theme">Θέμα εφαρμογής</string>
+    <string name="settings_language">Γλώσσα</string>
+    <string name="language_auto">Αυτόματα</string>
+    <string name="orientation_auto">Αυτόματα (μόνο κινητές συσκευές)</string>
+    <string name="orientation_landscape">Οριζόντιος</string>
+    <string name="orientation_90">Περιστροφή 90°</string>
+    <string name="orientation_180">Περιστροφή 180°</string>
+    <string name="orientation_270">Περιστροφή 270°</string>
+    <string name="theme_light">Φωτεινό</string>
+    <string name="theme_dark">Σκούρο</string>
+    <string name="cache_clear">Εκκαθάριση προσωρινής μνήμης</string>
+    <string name="button_cancel">Ακύρωση</string>
+    <string name="button_save">Αποθήκευση</string>
+    <string name="button_close">Κλείσιμο</string>
+    <string name="error_no_base_url">Δεν έχει ρυθμιστεί ακόμα πηγή.\n\nΠατήστε το πλήκτρο Πίσω ή αγγίξτε εδώ, εισαγάγετε το PIN και ανοίξτε τις ρυθμίσεις.</string>
+    <string name="error_load_failed">Δεν ήταν δυνατή η φόρτωση του πολυμέσου: %s</string>
+    <string name="error_no_playable_media">Δεν βρέθηκαν πολυμέσα για αναπαραγωγή</string>
+    <string name="error_offline">Δεν υπάρχει σύνδεση δικτύου</string>
+    <string name="error_no_media">Δεν βρέθηκαν εικόνες ή βίντεο στον φάκελο</string>
+    <string name="error_blocked">Ο διακομιστής έστειλε μια ιστοσελίδα αντί για το αρχείο (όριο πρόσβασης ή λήψης)</string>
+    <string name="error_drive_link">Δεν βρέθηκε ID φακέλου Google Drive</string>
+    <string name="error_drive_folder">Ο φάκελος Drive δεν βρέθηκε ή δεν είναι κοινόχρηστος για όλους όσοι έχουν τον σύνδεσμο</string>
+    <string name="error_listing">Η λίστα του φακέλου δεν είναι διαθέσιμη στον διακομιστή</string>
+    <string name="foreground_service_notification_text">Η ψηφιακή σήμανση εκτελείται στο παρασκήνιο</string>
+    <string name="foreground_service_channel_name">Υπηρεσία ψηφιακής σήμανσης TVSig</string>
+    <string name="foreground_service_channel_description">Διατηρεί σε λειτουργία την εφαρμογή ψηφιακής σήμανσης TVSig</string>
+    <string-array name="transition_options">
+        <item>Καμία</item>
+        <item>Σταδιακή εμφάνιση</item>
+        <item>Ολίσθηση αριστερά</item>
+        <item>Ολίσθηση δεξιά</item>
+        <item>Ολίσθηση πάνω</item>
+        <item>Ολίσθηση κάτω</item>
+        <item>Μεγέθυνση</item>
+        <item>Σμίκρυνση</item>
+        <item>Τυχαία</item>
+    </string-array>
+    <string name="settings_section_updates">Ενημερώσεις</string>
+    <string name="update_installed_version">Εγκατεστημένη έκδοση: %s</string>
+    <string name="settings_check_update">Έλεγχος για ενημερώσεις</string>
+    <string name="update_checking">Έλεγχος …</string>
+    <string name="update_available">Διαθέσιμη ενημέρωση: %s</string>
+    <string name="update_current">Είναι εγκατεστημένη η τελευταία έκδοση (%s)</string>
+    <string name="update_none">Δεν βρέθηκε έκδοση</string>
+    <string name="update_check_failed">Δεν ήταν δυνατός ο έλεγχος για ενημερώσεις: %s</string>
+    <string name="settings_install_update">Εγκατάσταση έκδοσης %s</string>
+    <string name="update_downloading">Λήψη … %d%%</string>
+    <string name="update_verifying">Επαλήθευση της λήψης …</string>
+    <string name="update_installing">Εγκατάσταση … η εφαρμογή θα επανεκκινήσει μετά</string>
+    <string name="update_needs_permission">Επιτρέψτε στο TVSig να εγκαθιστά εφαρμογές στην επόμενη οθόνη και πατήστε ξανά Εγκατάσταση</string>
+    <string name="update_failed">Η ενημέρωση απέτυχε: %s</string>
+    <string name="update_debug_build">Οι ενημερώσεις είναι διαθέσιμες μόνο στην τελική έκδοση της εφαρμογής</string>
+    <string name="update_error_network">Δεν υπάρχει σύνδεση με το GitHub</string>
+    <string name="update_error_no_apk">Η έκδοση δεν περιέχει αρχείο APK</string>
+    <string name="update_error_no_checksum">Η έκδοση δεν περιέχει αρχείο αθροίσματος ελέγχου, η ενημέρωση δεν θα εγκατασταθεί</string>
+    <string name="update_error_checksum">Το άθροισμα ελέγχου της λήψης δεν ταιριάζει, η ενημέρωση δεν θα εγκατασταθεί</string>
+    <string name="update_error_insecure">Η διεύθυνση λήψης δεν είναι ασφαλής</string>
+    <string name="update_error_too_large">Το αρχείο ενημέρωσης είναι αναπάντεχα μεγάλο</string>
+    <string name="update_error_storage">Δεν υπάρχει αρκετός ελεύθερος χώρος αποθήκευσης</string>
+</resources>

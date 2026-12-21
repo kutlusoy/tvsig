@@ -5,7 +5,7 @@
 Android digital signage app for phones, tablets and Android TV. It plays images and videos from a folder on your own web server or from a publicly shared Google Drive folder. There is no Google account, no API key, no Firebase and no license check. It keeps playing without a network, can be set up from a smartphone and can update itself on request.
 
 - **Application ID:** `com.kutlusoy.tvsig`
-- **Version:** 0.0.4
+- **Version:** 0.0.5
 - **Min SDK:** 24 (Android 7.0)
 - **License:** MIT
 
@@ -121,7 +121,7 @@ A changed file is downloaded next to the old one and only replaces it when it is
 
 ## Languages
 
-The app speaks English (default), German and Turkish. "Automatic" follows the language of the device and falls back to English. The language can be chosen in the settings, in this order: Automatic, English, Deutsch, Türkçe, and on the phone page of the setup, which also appears in these three languages. The texts are in `app/src/main/res/values/` (English), `values-de/` and `values-tr/`; a unit test checks that every text exists in all three languages with the same placeholders. To add a language: add a `values-xx/strings.xml`, a value in `AppLanguage` and the language list of the setting, and a dictionary in `app/src/main/assets/remote_setup.html`.
+The app speaks English (default), German, Turkish, Portuguese (Brazil), Spanish, French, Italian, Dutch, Polish, Russian, Croatian, Serbian (Latin), Bosnian, Bulgarian, Greek, Romanian, Albanian and Slovenian. "Automatic" follows the language of the device and falls back to English. The language can be chosen in the settings, in this order: Automatic, English, Deutsch, Türkçe, Português (Brasil), Español, Français, Italiano, Nederlands, Polski, Русский, Hrvatski, Srpski, Bosanski, Български, Ελληνικά, Română, Shqip, Slovenščina, and on the phone page of the setup, which also appears in these languages. The texts are in `app/src/main/res/values/` (English) and one `values-xx/` folder per language; a unit test checks that every text exists in all languages with the same placeholders. To add a language: add a `values-xx/strings.xml`, a value in `AppLanguage` and the language list of the setting, and a dictionary in `app/src/main/assets/remote_setup.html`.
 
 ## Settings
 
@@ -133,7 +133,7 @@ Press the back key (or the back button of a TV remote) and enter the PIN. The de
 - Base URL and subfolder (web server) or ID of the main Drive folder and folder (Drive), "Choose folder", "Test connection" and "Set up with a smartphone"
 - Display time per image: 3, 5, 8, 10, 15, 20, 30, 45, 60, 90, 120, 180 or 300 seconds
 - Carousel time before the videos: off, or 1, 2, 3, 5, 10, 15, 30 or 60 minutes (the earliest time the videos come after the images started to loop, off is one round of the images, then the videos)
-- Language: automatic (the language of the device), English, German or Turkish
+- Language: automatic (the language of the device), English, German, Turkish, Portuguese (Brazil), Spanish, French, Italian, Dutch, Polish, Russian, Croatian, Serbian (Latin), Bosnian, Bulgarian, Greek, Romanian, Albanian or Slovenian
 - Backdrop around images: zoomed and blurred, or mirrored and blurred
 - Transition effect: none, fade, slide (left, right, up, down), zoom in, zoom out or random (a different effect for every change)
 - Screen orientation: landscape, 90, 180, 270 degrees (clockwise rotation of the content) or auto (sensor, phones and tablets only)
@@ -196,7 +196,7 @@ Classes that are read or written with Gson (the settings of the phone setup, the
 | Workflow | Trigger | What it does |
 |---|---|---|
 | `CI` | every push, pull requests, manual | Unit tests, lint, keep rules check, debug APK as build artifact |
-| `Release` | tag `v*` (for example `v0.0.4`) | Checks the tag against `app/version.txt`, runs the tests, builds the signed APK and AAB, verifies the APK (application ID, version, certificate), publishes a GitHub release. The release page lists the signing certificate (SHA-256 and SHA-1), the SHA-256 of the APK and the bundle, the version code, the Android versions and the source commit, and offers `SHA256SUMS.txt` (tags with a suffix such as `-rc1` become pre-releases) |
+| `Release` | tag `v*` (for example `v0.0.5`) | Checks the tag against `app/version.txt`, runs the tests, builds the signed APK and AAB, verifies the APK (application ID, version, certificate), publishes a GitHub release. The release page lists the signing certificate (SHA-256 and SHA-1), the SHA-256 of the APK and the bundle, the version code, the Android versions and the source commit, and offers `SHA256SUMS.txt` (tags with a suffix such as `-rc1` become pre-releases) |
 
 The release workflow needs these repository secrets (Settings, Secrets and variables, Actions):
 
@@ -210,13 +210,13 @@ The release workflow needs these repository secrets (Settings, Secrets and varia
 
 The full step by step guide (creating the keystore, setting the secrets on Windows, Linux and macOS, running a release, troubleshooting) is in [doc/guideline-release-signing.md](doc/guideline-release-signing.md).
 
-The version of the app is in one file, **`app/version.txt`** (for example `0.0.4`, or `0.1.0-rc1` for a pre-release). The Android version name is that text, the version code is derived from it (`major * 1,000,000 + minor * 1,000 + patch`, so `0.0.4` is 4, `0.1.0` is 1000 and `1.0.0` is 1000000). `tools/version.py` checks the file and the release workflow compares it with the tag.
+The version of the app is in one file, **`app/version.txt`** (for example `0.0.5`, or `0.1.0-rc1` for a pre-release). The Android version name is that text, the version code is derived from it (`major * 1,000,000 + minor * 1,000 + patch`, so `0.0.5` is 5, `0.1.0` is 1000 and `1.0.0` is 1000000). `tools/version.py` checks the file and the release workflow compares it with the tag.
 
 To release: change `app/version.txt`, commit, then push the matching tag.
 
 ```bash
-git tag v0.0.4
-git push origin v0.0.4
+git tag v0.0.5
+git push origin v0.0.5
 ```
 
 ## Updates from inside the app

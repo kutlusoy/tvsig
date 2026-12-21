@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_title">О приложении TVSig</string>
+    <string name="about_version">Версия: %1$s (%2$d)</string>
+    <string name="about_author">Автор: %s</string>
+    <string name="about_repo">Репозиторий: %s</string>
+    <string name="about_license">Лицензия: MIT</string>
+    <string name="about_contact">Контакт: %s</string>
+    <string name="pin_enter">Введите PIN-код</string>
+    <string name="pin_incorrect">Неверный PIN-код</string>
+    <string name="button_exit">Выход</string>
+    <string name="button_change_pin">Изменить PIN-код</string>
+    <string name="pin_changed">PIN-код изменён</string>
+    <string name="pin_current">Текущий PIN-код</string>
+    <string name="pin_new">Новый PIN-код</string>
+    <string name="pin_confirm_new">Подтвердите новый PIN-код</string>
+    <string name="error_pins_dont_match">PIN-коды не совпадают</string>
+    <string name="settings_title">Настройки</string>
+    <string name="settings_base_url">Базовый URL веб-сервера</string>
+    <string name="settings_base_url_helper">например, https://example.com/signage</string>
+    <string name="settings_drive_id">ID главной папки на Диске</string>
+    <string name="settings_drive_id_helper">ID указан в ссылке на папку после /folders/</string>
+    <string name="settings_source_type">Тип источника</string>
+    <string name="source_web">Веб-сервер</string>
+    <string name="source_drive">Google Диск</string>
+    <string name="settings_folder_helper">Можно выбрать из списка кнопкой \"Выбрать папку\"</string>
+    <string name="settings_subfolder">Папка (путь)</string>
+    <string name="settings_delay">Время показа одного изображения</string>
+    <string name="settings_carousel">Время карусели перед видео</string>
+    <string name="option_previous">Предыдущее значение</string>
+    <string name="option_next">Следующее значение</string>
+    <string name="seconds_format">%d сек.</string>
+    <string name="minutes_format">%d мин.</string>
+    <string name="carousel_off">Выкл.</string>
+    <string name="settings_remote_hint">Стрелки влево и вправо меняют значение, OK переходит дальше, Назад отменяет.</string>
+    <string name="settings_section_source">Источник</string>
+    <string name="settings_section_playback">Воспроизведение</string>
+    <string name="settings_section_display">Экран</string>
+    <string name="settings_section_security">Безопасность и обслуживание</string>
+    <string name="settings_pick_folder">Выбрать папку</string>
+    <string name="folder_picker_title">Выберите папку</string>
+    <string name="folder_picker_loading">Загрузка папок…</string>
+    <string name="folder_picker_root">Главная папка</string>
+    <string name="folder_picker_use">✓  Использовать эту папку</string>
+    <string name="folder_picker_up">↑  На уровень выше</string>
+    <string name="folder_picker_folder">›  %s</string>
+    <string name="folder_picker_empty">Вложенных папок больше нет</string>
+    <string name="folder_picker_max_depth">Достигнута максимальная глубина (%d уровней)</string>
+    <string name="folder_picker_error">Не удалось загрузить папки: %s</string>
+    <string name="settings_remote_setup">Настройка со смартфона</string>
+    <string name="remote_title">Настройка со смартфона</string>
+    <string name="remote_hint">Подключите смартфон к той же сети Wi-Fi, отсканируйте QR-код камерой и введите настройки на смартфоне.</string>
+    <string name="remote_no_network">Нет подключения к сети. Подключите телевизор к сети.</string>
+    <string name="remote_failed">Не удалось запустить настройку.</string>
+    <string name="settings_test_connection">Проверить соединение</string>
+    <string name="test_running">Проверка…</string>
+    <string name="test_ok">Найдено файлов: %1$d (изображений: %2$d, видео: %3$d)</string>
+    <string name="test_failed">Ошибка: %s</string>
+    <string name="test_no_url">Сначала укажите источник</string>
+    <string name="settings_transition">Эффект перехода</string>
+    <string name="settings_backdrop">Фон за изображениями</string>
+    <string name="backdrop_zoom">Увеличенный и размытый</string>
+    <string name="backdrop_mirror">Зеркальный и размытый</string>
+    <string name="settings_orientation">Ориентация экрана</string>
+    <string name="settings_theme">Тема приложения</string>
+    <string name="settings_language">Язык</string>
+    <string name="language_auto">Автоматически</string>
+    <string name="orientation_auto">Автоматически (только мобильные устройства)</string>
+    <string name="orientation_landscape">Альбомная</string>
+    <string name="orientation_90">Поворот на 90°</string>
+    <string name="orientation_180">Поворот на 180°</string>
+    <string name="orientation_270">Поворот на 270°</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="cache_clear">Очистить кэш</string>
+    <string name="button_cancel">Отмена</string>
+    <string name="button_save">Сохранить</string>
+    <string name="button_close">Закрыть</string>
+    <string name="error_no_base_url">Источник ещё не настроен.\n\nНажмите кнопку «Назад» или коснитесь здесь, введите PIN-код и откройте настройки.</string>
+    <string name="error_load_failed">Не удалось загрузить медиафайл: %s</string>
+    <string name="error_no_playable_media">Не найдено воспроизводимых медиафайлов</string>
+    <string name="error_offline">Нет подключения к сети</string>
+    <string name="error_no_media">В папке не найдено изображений или видео</string>
+    <string name="error_blocked">Сервер отправил веб-страницу вместо файла (ограничение доступа или загрузки)</string>
+    <string name="error_drive_link">ID папки Google Диска не найден</string>
+    <string name="error_drive_folder">Папка на Диске не найдена или недоступна всем, у кого есть ссылка</string>
+    <string name="error_listing">Список файлов папки недоступен на сервере</string>
+    <string name="foreground_service_notification_text">Цифровая вывеска работает в фоновом режиме</string>
+    <string name="foreground_service_channel_name">Служба цифровой вывески TVSig</string>
+    <string name="foreground_service_channel_description">Поддерживает работу приложения цифровой вывески TVSig</string>
+    <string-array name="transition_options">
+        <item>Нет</item>
+        <item>Затухание</item>
+        <item>Сдвиг влево</item>
+        <item>Сдвиг вправо</item>
+        <item>Сдвиг вверх</item>
+        <item>Сдвиг вниз</item>
+        <item>Приближение</item>
+        <item>Отдаление</item>
+        <item>Случайно</item>
+    </string-array>
+    <string name="settings_section_updates">Обновления</string>
+    <string name="update_installed_version">Установленная версия: %s</string>
+    <string name="settings_check_update">Проверить обновления</string>
+    <string name="update_checking">Проверка …</string>
+    <string name="update_available">Доступно обновление: %s</string>
+    <string name="update_current">Установлена последняя версия (%s)</string>
+    <string name="update_none">Релизов не найдено</string>
+    <string name="update_check_failed">Не удалось проверить обновления: %s</string>
+    <string name="settings_install_update">Установить версию %s</string>
+    <string name="update_downloading">Загрузка … %d%%</string>
+    <string name="update_verifying">Проверка загруженного файла …</string>
+    <string name="update_installing">Установка … после этого приложение перезапустится</string>
+    <string name="update_needs_permission">Разрешите TVSig устанавливать приложения на следующем экране, затем снова нажмите «Установить»</string>
+    <string name="update_failed">Не удалось обновить: %s</string>
+    <string name="update_debug_build">Обновления доступны только в релизной версии приложения</string>
+    <string name="update_error_network">Нет соединения с GitHub</string>
+    <string name="update_error_no_apk">В релизе нет APK-файла</string>
+    <string name="update_error_no_checksum">В релизе нет файла контрольных сумм, обновление не будет установлено</string>
+    <string name="update_error_checksum">Контрольная сумма загруженного файла не совпадает, обновление не будет установлено</string>
+    <string name="update_error_insecure">Адрес загрузки небезопасен</string>
+    <string name="update_error_too_large">Файл обновления неожиданно большой</string>
+    <string name="update_error_storage">Недостаточно свободной памяти</string>
+</resources>

@@ -42,6 +42,8 @@ class LocalizationTest {
     private fun placeholders(text: String) = placeholder.findAll(text).map { it.value }.sorted().toList()
 
     private val english = load("values")
+    private val otherFolders = listOf("values-pt-rBR", "values-es", "values-fr", "values-it", "values-nl", "values-pl", "values-ru",
+        "values-hr", "values-b+sr+Latn", "values-bs", "values-bg", "values-el", "values-ro", "values-sq", "values-sl")
 
     private fun check(folder: String) {
         val other = load(folder)
@@ -68,6 +70,9 @@ class LocalizationTest {
     fun turkishIsComplete() = check("values-tr")
 
     @Test
+    fun everyOtherLanguageIsComplete() = otherFolders.forEach { check(it) }
+
+    @Test
     fun theTextsAreNotJustCopiedFromEnglish() {
         val german = load("values-de")
         val turkish = load("values-tr")
@@ -79,8 +84,9 @@ class LocalizationTest {
     }
 
     @Test
-    fun theLanguageOrderIsEnglishGermanTurkish() {
-        assertEquals(listOf("", "en", "de", "tr"), AppLanguage.values().map { it.tag })
+    fun theLanguageOrderIsTheOrderOfTheChoice() {
+        assertEquals(listOf("", "en", "de", "tr", "pt-BR", "es", "fr", "it", "nl", "pl", "ru", "hr", "sr-Latn", "bs", "bg", "el", "ro", "sq", "sl"), AppLanguage.values().map { it.tag })
+        assertEquals(AppLanguage.values().map { it.id }, AppLanguage.values().indices.toList())
         assertEquals(AppLanguage.AUTO, AppLanguage.fromId(99))
     }
 
@@ -92,7 +98,7 @@ class LocalizationTest {
         ).map { ErrorMessages.codeOf(it) }
         codes.forEach { assertNotNull(it) }
         assertNull(ErrorMessages.codeOf("something else"))
-        listOf("values", "values-de", "values-tr").forEach { folder ->
+        (listOf("values", "values-de", "values-tr") + otherFolders).forEach { folder ->
             val strings = load(folder).strings
             codes.forEach { assertTrue("$folder lacks error_$it", strings.containsKey("error_$it")) }
         }
