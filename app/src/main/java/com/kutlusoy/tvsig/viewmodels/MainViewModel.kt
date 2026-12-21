@@ -5,6 +5,7 @@ import android.os.SystemClock
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import com.kutlusoy.tvsig.R
+import com.kutlusoy.tvsig.models.CarouselPlan
 import com.kutlusoy.tvsig.models.Constants
 import com.kutlusoy.tvsig.models.CurrentMedia
 import com.kutlusoy.tvsig.models.MediaFile
@@ -40,6 +41,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
     private var tokenCounter = 0L
     private var consecutiveFailures = 0
     private var lastShownAt = SystemClock.elapsedRealtime()
+    private var carousel: CarouselPlan? = null
 
     init {
         loadPlaylist()
@@ -138,12 +140,14 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
     private fun showCurrent() {
         val state = _presentationState.value as? PresentationState.Success ?: return
         val file = state.files[state.currentIndex]
+        val plan = carouselFor(state.files)
 
         showJob?.cancel()
         showJob = viewModelScope.launch {
             when (val result = repository.ensureLocal(file)) {
                 is Result.Success -> {
                     lastShownAt = SystemClock.elapsedRealtime()
+                    plan.onShown(state.currentIndex, lastShownAt)
                     _currentMedia.value = CurrentMedia(file, result.data.absolutePath, ++tokenCounter)
                     prefetchNext(state)
                 }
@@ -184,16 +188,26 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
         }
     }
 
-    fun moveToNextFile() = moveBy(1)
+    fun moveToNextFile() {
+        val state = _presentationState.value as? PresentationState.Success ?: return
+        if (state.files.isEmpty()) return
+        val next = carouselFor(state.files).next(state.currentIndex, SystemClock.elapsedRealtime())
+        _presentationState.value = state.copy(currentIndex = next)
+        showCurrent()
+    }
 
-    fun moveToPreviousFile() = moveBy(-1)
-
-    private fun moveBy(step: Int) {
+    fun moveToPreviousFile() {
         val state = _presentationState.value as? PresentationState.Success ?: return
         val size = state.files.size
         if (size == 0) return
-        _presentationState.value = state.copy(currentIndex = (state.currentIndex + step + size) % size)
+        _presentationState.value = state.copy(currentIndex = (state.currentIndex - 1 + size) % size)
         showCurrent()
+    }
+
+    private fun carouselFor(files: List<MediaFile>): CarouselPlan {
+        val limitMs = preferenceHelper.getCarouselSeconds() * 1000L
+        return carousel?.takeIf { it.matches(files, limitMs) }
+            ?: CarouselPlan(files, limitMs).also { carousel = it }
     }
 
     fun verifyPin(enteredPin: String) = enteredPin == preferenceHelper.getPin()

@@ -26,9 +26,12 @@
     <string name="settings_folder_helper">\"Klasör seç\" ile listeden seçilebilir</string>
     <string name="settings_subfolder">Klasör (yol)</string>
     <string name="settings_delay">Görsel başına gösterim süresi</string>
+    <string name="settings_carousel">Videolardan önce döngü süresi</string>
     <string name="option_previous">Önceki değer</string>
     <string name="option_next">Sonraki değer</string>
     <string name="seconds_format">%d saniye</string>
+    <string name="minutes_format">%d dakika</string>
+    <string name="carousel_off">Kapalı</string>
     <string name="settings_remote_hint">Sol ve sağ ok tuşları değeri değiştirir, Tamam bir sonrakine geçer, Geri iptal eder.</string>
     <string name="settings_section_source">Kaynak</string>
     <string name="settings_section_playback">Oynatma</string>

@@ -15,6 +15,7 @@ data class RemoteSettings(
     val driveId: String = "",
     val drivePath: String = "",
     val slideDelay: Int = 10,
+    val carouselSeconds: Int = 0,
     val transition: Int = 1,
     val backdrop: Int = 0,
     val language: Int = 0,
@@ -28,6 +29,7 @@ data class RemoteSettings(
         if (AppLanguage.values().none { it.id == language }) return null
         if (orientation !in ORIENTATIONS) return null
         if (slideDelay !in MIN_DELAY..MAX_DELAY) return null
+        if (carouselSeconds !in 0..MAX_CAROUSEL) return null
         if (listOf(baseUrl, subfolder, driveId, drivePath).any { it.length > MAX_TEXT }) return null
 
         return current.copy(
@@ -37,6 +39,7 @@ data class RemoteSettings(
             driveId = driveId.trim(),
             drivePath = FolderPath.normalize(drivePath),
             slideDelay = slideDelay,
+            carouselSeconds = carouselSeconds,
             transition = transition,
             backdrop = backdrop,
             language = language,
@@ -48,6 +51,7 @@ data class RemoteSettings(
         private val ORIENTATIONS = setOf(-1, 0, 90, 180, 270)
         private const val MIN_DELAY = 3
         private const val MAX_DELAY = 3600
+        private const val MAX_CAROUSEL = 24 * 3600
         private const val MAX_TEXT = 2000
 
         fun from(settings: AppSettings) = RemoteSettings(
@@ -57,6 +61,7 @@ data class RemoteSettings(
             driveId = settings.driveId,
             drivePath = settings.drivePath,
             slideDelay = settings.slideDelay,
+            carouselSeconds = settings.carouselSeconds,
             transition = settings.transition,
             backdrop = settings.backdrop,
             language = settings.language,

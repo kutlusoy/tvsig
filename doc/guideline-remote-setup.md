@@ -19,7 +19,7 @@ A TV has no copy and paste and a remote control makes typing slow. The setup fro
 2. The TV shows a QR code and an address such as `192.168.1.23:8080`.
 3. Connect the phone to the **same network** as the TV and scan the QR code with the camera. The setup page opens in the phone browser.
 4. On the page choose the source (web server or Google Drive), paste the base URL or the Drive folder ID, and press **Choose folder** to browse the folders level by level. **Test connection** reports how many images and videos were found.
-5. Choose the display time, the transition and the orientation, then press **Save on the TV**.
+5. Choose the display time, the carousel time, the transition and the orientation, then press **Save on the TV**.
 
 The TV saves the values, closes the settings and starts the playback. The PIN cannot be changed from the phone.
 

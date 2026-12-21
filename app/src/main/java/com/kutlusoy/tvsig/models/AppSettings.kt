@@ -9,6 +9,7 @@ data class AppSettings(
     val driveId: String = "",
     val drivePath: String = "",
     val slideDelay: Int = 10,
+    val carouselSeconds: Int = 0,
     val transition: Int = TransitionType.DEFAULT.id,
     val backdrop: Int = BackdropMode.DEFAULT.id,
     val language: Int = AppLanguage.DEFAULT.id,

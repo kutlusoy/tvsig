@@ -141,6 +141,13 @@
                 app:optionTitle="@string/settings_delay" />
 
             <com.kutlusoy.tvsig.ui.views.OptionRow
+                android:id="@+id/carouselRow"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/margin_small"
+                app:optionTitle="@string/settings_carousel" />
+
+            <com.kutlusoy.tvsig.ui.views.OptionRow
                 android:id="@+id/transitionRow"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"

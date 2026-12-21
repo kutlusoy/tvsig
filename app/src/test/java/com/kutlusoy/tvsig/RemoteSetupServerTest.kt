@@ -70,7 +70,7 @@ class RemoteSetupServerTest {
     fun theStateUsesTheFieldNamesOfThePage() {
         val (code, body) = call("GET", "/api/state")
         assertEquals(200, code)
-        listOf("sourceType", "baseUrl", "subfolder", "driveId", "drivePath", "slideDelay", "transition", "backdrop", "language", "orientation")
+        listOf("sourceType", "baseUrl", "subfolder", "driveId", "drivePath", "slideDelay", "carouselSeconds", "transition", "backdrop", "language", "orientation")
             .forEach { assertTrue("missing $it in $body", body.contains("\"$it\"")) }
     }
 
